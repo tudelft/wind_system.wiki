@@ -13,3 +13,7 @@ The system is divided into 15 modules, where each module comprises 9 fans along 
 | *General overview of the hardware architecture of our wind system. Each wind module consists of 9 fans controlled by an Arduino Mega microcontroller via PWM signals. All modules are controlled by a script running on the Raspberry Pi 4 board via a UDP protocol established over an Ethernet network. The user can define and change the parameters of the wind generation from a host machine connected to the Raspberry Pi via a standard WiFi protocol.*|
 
 The electrical components like power supplies, fuses, network switch and RPi are mounted on a DIN rail. The entire system is designed to be powered from a non-industrial power outlet (12V/500W at full-load operation). The enclosure of the fan was designed in `Autodesk Professional' and constructed using aluminium profiles, metal sheets, HPL (High Pressure Laminate) plates. The system is modular and allows to simply access, remove or replace sections of 9 fans mounted on a box-like frame, driven by telescopic guides. The enclosure placed on a set of sturdy wheels makes it a mobile unit that is easily transportable.
+
+# Scientific Papers and Thesis
+
+* [An Experimental Study of Wind Resistance and Power Consumption in MAVs with a Low-Speed Multi-Fan Wind System](https://arxiv.org/pdf/2202.06723.pdf)
