@@ -1,1 +1,0 @@
-For the purpose of drone testing in real-life scenarios, a low-speed multi-fan wind system was designed and built. The solution presented here consists of an array of 135 axial fans that occupy a space of 1.2 x 0.75 meters, for a total wind surface of 0.9m^2. 
