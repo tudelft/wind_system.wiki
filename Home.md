@@ -8,7 +8,7 @@ We present here, a low-speed multi-fan wind system dedicated to MAVs testing. Th
 
 The system is divided into 15 modules, where each module comprises 9 fans along with an independent control unit, a low-power CMOS 8-bit microcontroller based on the AVR Arduino Mega architecture. The 4-wire fans offer a pulse width modulation (PWM) based control and access to a tachometer reading. All modules are equipped with an Ethernet port in order to allow connection to a network switch. Next in the line is Raspberry Pi 4B (RPi), which collects and sends data periodically through the UDP protocol. A simple Python script allows to set a certain PWM signal, read RPM of each fan and set preprogrammed functions for oscillating wind airstreams at various frequencies and RPMs ranging from 0-3600. The hardware architecture is shown below.
 
-|<img src="https://github.com/tudelft/wind_system/blob/main/content/photos/FIG2.png" width="60%" >| 
+|<img src="https://github.com/tudelft/mavlab/blob/master/photos/wind_system/system_architecture.png" width="60%" >| 
 |:--:| 
 | *General overview of the hardware architecture of our wind system. Each wind module consists of 9 fans controlled by an Arduino Mega microcontroller via PWM signals. All modules are controlled by a script running on the Raspberry Pi 4 board via a UDP protocol established over an Ethernet network. The user can define and change the parameters of the wind generation from a host machine connected to the Raspberry Pi via a standard WiFi protocol.*|
 
