@@ -4,8 +4,7 @@ We present here, a low-speed multi-fan wind system dedicated to MAVs testing. Th
 
 |<img src="https://github.com/tudelft/mavlab/blob/master/photos/wind_system/wind_system_flapper.jpg" width="60%" >|
 |:--:| 
-| *
-Open-source, open-hardware multi-fan wind system dedicated to MAVs testing. In front of the wind system we can see Flapper, a 100-gram bio-inspired flapping-wing MAV from company Flapper Drones.*|
+| *Open-source, open-hardware multi-fan wind system dedicated to MAVs testing. In front of the wind system we can see Flapper, a 100-gram bio-inspired flapping-wing MAV from company Flapper Drones.*|
 
 
 # Working Principle and Design
