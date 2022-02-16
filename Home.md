@@ -17,3 +17,4 @@ The electrical components like power supplies, fuses, network switch and RPi are
 # Scientific Papers and Thesis
 
 * [An Experimental Study of Wind Resistance and Power Consumption in MAVs with a Low-Speed Multi-Fan Wind System](https://arxiv.org/pdf/2202.06723.pdf)
+* [Flying into the wind: A Flapping wing MAV that exploits wing kinematic asymmetries to passively steer into the direction of incoming airflow](https://www.frontiersin.org/articles/10.3389/frobt.2022.820363/abstract)
