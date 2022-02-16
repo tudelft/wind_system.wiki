@@ -14,7 +14,7 @@ The system is divided into 15 modules, where each module comprises 9 fans along 
 
 The electrical components like power supplies, fuses, network switch and RPi are mounted on a DIN rail. The entire system is designed to be powered from a non-industrial power outlet (12V/500W at full-load operation). The enclosure of the fan was designed in `Autodesk Professional' and constructed using aluminium profiles, metal sheets, HPL (High Pressure Laminate) plates. The system is modular and allows to simply access, remove or replace sections of 9 fans mounted on a box-like frame, driven by telescopic guides. The enclosure placed on a set of sturdy wheels makes it a mobile unit that is easily transportable.
 
-# Scientific Papers and Thesis
+# Scientific Papers
 
 * [An Experimental Study of Wind Resistance and Power Consumption in MAVs with a Low-Speed Multi-Fan Wind System](https://arxiv.org/pdf/2202.06723.pdf)
 * [Flying into the wind: A Flapping wing MAV that exploits wing kinematic asymmetries to passively steer into the direction of incoming airflow](https://www.frontiersin.org/articles/10.3389/frobt.2022.820363/abstract)
