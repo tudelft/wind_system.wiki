@@ -45,3 +45,4 @@ def continuous():
 * [An Experimental Study of Wind Resistance and Power Consumption in MAVs with a Low-Speed Multi-Fan Wind System](https://arxiv.org/pdf/2202.06723.pdf)
 * [Flying into the wind: A Flapping wing MAV that exploits wing kinematic asymmetries to passively steer into the direction of incoming airflow](https://www.frontiersin.org/articles/10.3389/frobt.2022.820363/abstract)
 * [Battle the Wind: Improving Flight Stability of a Flapping Wing Micro Air Vehicle Under Wind Disturbance With Onboard Thermistor-Based Airflow Sensing](https://ieeexplore.ieee.org/document/9829282)
+* [Embodied airflow sensing for improved in-gust flight of flapping wing MAVs](https://www.frontiersin.org/articles/10.3389/frobt.2022.1060933/full)
